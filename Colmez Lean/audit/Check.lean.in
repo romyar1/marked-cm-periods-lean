@@ -1,0 +1,21 @@
+open Lean
+run_cmd do
+  let env ← getEnv
+  for i in [:env.header.moduleNames.size] do
+    let m := env.header.moduleNames[i]!
+    if m.toString == "external" || m.toString == "main" ||
+        (`New.LiteratureInputs).isPrefixOf m then
+      throwError "unexpected literature-axiom import {m}"
+    if (`Colmez).isPrefixOf m || (`ColmezArithmetic).isPrefixOf m ||
+        (`SharedLean).isPrefixOf m then
+      let mut checked := 0
+      for c in env.header.moduleData[i]!.constants do
+        let axioms ← collectAxioms c.name
+        for a in axioms do
+          unless #[`propext, `Classical.choice, `Quot.sound].contains a do
+            throwError "unexpected axiom {a} in {c.name}"
+        checked := checked + 1
+        if let .thmInfo _ := c then
+          if !c.name.isInternal then
+            IO.println s!"THM {m} {c.name} {axioms.toList}"
+      IO.println s!"MODULE {m} {checked}"

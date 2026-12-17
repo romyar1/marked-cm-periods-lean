@@ -1,0 +1,19 @@
+name = "Colmez"
+version = "0.1.0"
+defaultTargets = ["Colmez"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.1"
+
+[[require]]
+name = "SharedLean"
+path = "../Shared Lean"
+
+[[lean_lib]]
+name = "Colmez"

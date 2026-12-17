@@ -1,0 +1,95 @@
+{
+  "source_commit": "e057ea21b440cdf1d337ce2f33e4018ee2438fd8",
+  "source_tree": "cad7a22fb21b9a4a9dd301b3e522f2b859ab5a36",
+  "manuscript_sha256": "3266edfbff5ea5007979b550bdf7714f5145bb4ede8d0a20295d1cdac314bf40",
+  "compiler": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "source_comparison": {
+    "publication_record_sha256": "48d7d8f86de13e1a080eea13a9ea2db39196ad4f6e8c79ed06f28c1f975952f6",
+    "historical_modules": 1940,
+    "historical_traces_retained": 94,
+    "selected_modules": 1880,
+    "identical_sources": 1874,
+    "identical_local_import_closures": 1850,
+    "lower_bound_local_closure": 1760,
+    "lower_bound_unchanged": true,
+    "direct_imports": 4189,
+    "direct_nonlocal_modules": 459,
+    "imports_sha256": "76af2bbdde79e1678a9fb4713712dbb95e512fe1bd6c0b435770782f2b706928",
+    "labels": 45,
+    "links": 196,
+    "distinct_names": 194,
+    "unchanged_local_closure_names": 169,
+    "names_with_changed_local_imports": {
+      "cor:height": [
+        "Colmez.HasSignature.colmez",
+        "Colmez.HasVarietySignature.colmez",
+        "Colmez.IsColmezHeight.faltings",
+        "Colmez.IsColmezHeight.height",
+        "Colmez.PotentialSignature.colmez",
+        "Colmez.PotentialSignature.faltings",
+        "Colmez.PotentialSignature.stable_iff",
+        "Colmez.PotentialSignature.varietyHeight_lower_bound"
+      ],
+      "cor:induced": [
+        "Colmez.induced_component_different",
+        "Colmez.induced_component_height"
+      ],
+      "prop:comparison": [
+        "Colmez.CMModel.tensorMetric_betti",
+        "Colmez.CMModel.tensor_equality",
+        "Colmez.IsColmezHeight.pair",
+        "Colmez.IsColmezHeight.tensor_comparison"
+      ],
+      "prop:onesign": [
+        "Colmez.GeometricPeriod.approx_criteria"
+      ],
+      "thm:period": [
+        "Colmez.IsColmezHeight.formula",
+        "Colmez.cmZero_topological",
+        "Colmez.colmez_conjecture",
+        "Colmez.colmez_on_CMZero",
+        "Colmez.colmez_period_theorem",
+        "Colmez.rational_presentation"
+      ],
+      "thm:sign": [
+        "Colmez.CMModel.tensor_degree_eq",
+        "Colmez.CMModel.tensor_lower_bound",
+        "Colmez.quotientDegree_eq",
+        "Colmez.quotient_lower_bound"
+      ]
+    },
+    "mathlib_subset": {
+      "modules": 167,
+      "names_in_map": 37,
+      "labels_touched": 18,
+      "complete_labels": 0,
+      "module_names_sha256": "1bb20660928252a2bb49142a0bbd17def60f5b37eafe7f84b4c722de4dd747a8",
+      "historical_declarations": 2283,
+      "historical_public_theorems": 1125,
+      "historical_census_sha256": "a74e59cb4615ebe0dac33f85317235025dcd84f75db79a0939a6a1e90ceb8b7b"
+    }
+  },
+  "fresh_checks": {
+    "source_dependencies": {
+      "command": "lean --src-deps",
+      "modules": 1880,
+      "direct_imports": 4189,
+      "mismatches": 0,
+      "elaborates_declarations": false
+    },
+    "mathlib_subset": {
+      "modules": 167,
+      "declarations": 2283,
+      "public_theorems": 1125,
+      "mapped_names": 37,
+      "labels_touched": 18,
+      "complete_labels": 0,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "census_sha256": "a74e59cb4615ebe0dac33f85317235025dcd84f75db79a0939a6a1e90ceb8b7b"
+    }
+  }
+}

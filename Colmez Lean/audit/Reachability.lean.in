@@ -1,0 +1,21 @@
+/- Each row lists a local or shared constant and the indices of its
+   local or shared dependencies, including the constants in its type.
+   The separate axiom audit includes external dependencies as well. -/
+open Lean
+set_option maxHeartbeats 0 in
+run_cmd do
+  let env ← getEnv
+  let mut idx : Std.HashMap Name Nat := {}
+  let mut rows : Array (Name × ConstantInfo) := #[]
+  for i in [:env.header.moduleNames.size] do
+    let m := env.header.moduleNames[i]!
+    if (`Colmez).isPrefixOf m || (`ColmezArithmetic).isPrefixOf m ||
+        (`SharedLean).isPrefixOf m then
+      for c in env.header.moduleData[i]!.constants do
+        if !idx.contains c.name then idx := idx.insert c.name rows.size
+        rows := rows.push (m,c)
+  for (m,c) in rows do
+    let mut refs : Array Nat := #[]
+    for k in c.getUsedConstantsAsSet do
+      if let some j := idx[k]? then refs := refs.push j
+    IO.println (Json.arr #[toJson m.toString,toJson c.name.toString,toJson idx[c.name]!,toJson refs]).compress

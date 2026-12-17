@@ -1,0 +1,423 @@
+{
+  "thm:period": {
+    "declarations": [
+      "Colmez.colmez_conjecture",
+      "Colmez.colmez_period_theorem",
+      "Colmez.IsColmezHeight.formula",
+      "Colmez.colmez_on_CMZero",
+      "Colmez.cmZero_topological",
+      "Colmez.cmZero_span",
+      "Colmez.rational_presentation"
+    ],
+    "note": "The unique rational height on CM⁰ and its value on every balanced complex class function after extension of scalars. The Galois CM average is explicit."
+  },
+  "cor:height": {
+    "declarations": [
+      "Colmez.PotentialSignature.colmez",
+      "Colmez.IsColmezHeight.faltings",
+      "Colmez.IsColmezHeight.height",
+      "Colmez.HasSignature.colmez",
+      "Colmez.HasVarietySignature.colmez",
+      "Colmez.PotentialSignature.stable_iff",
+      "Colmez.PotentialSignature.faltings",
+      "Colmez.PotentialSignature.varietyHeight_lower_bound"
+    ],
+    "note": "Type totals, abelian schemes and varieties over number fields, including CM actions defined after finite extension. The analytic formula uses one average on a normal CM splitting field."
+  },
+  "thm:sign": {
+    "declarations": [
+      "Colmez.marked_height_lower_bound",
+      "Colmez.quotient_lower_bound",
+      "Colmez.quotientDegree_eq",
+      "Colmez.Measured.evaluation_kernel",
+      "Colmez.CMModel.tensor_lower_bound",
+      "Colmez.CMModel.tensor_degree_eq",
+      "Colmez.log_section_index",
+      "SharedLean.TensorLine.sectionQuotient"
+    ],
+    "note": "The intrinsic height and the Arakelov degree on the integral tensor of both quotient lines, computed with any nonzero section. The lower bound uses no average."
+  },
+  "lem:ramification": {
+    "declarations": [
+      "Colmez.ramification_uniformizers",
+      "Colmez.inertia_fiber_order",
+      "SharedLean.CM.sum_breaks"
+    ],
+    "note": "Uniformizer differences, inertia fibres and the lower ramification filtration."
+  },
+  "prop:comparison": {
+    "declarations": [
+      "Colmez.component_comparison",
+      "Colmez.IsColmezHeight.pair",
+      "Colmez.CMModel.quotient_gaps",
+      "Colmez.IsColmezHeight.tensor_comparison",
+      "Colmez.CMModel.tensorMetric_betti",
+      "Colmez.CMModel.tensor_equality"
+    ],
+    "note": "Comparison with measured periods, both orders of the defining identity and the two finite valuation gaps."
+  },
+  "lem:length": {
+    "declarations": [
+      "Colmez.tangent_length"
+    ],
+    "note": "The averaged tangent norm in the primitive Lie frame with its degree correction."
+  },
+  "cor:induced": {
+    "declarations": [
+      "Colmez.induced_component_height",
+      "Colmez.induced_component_different"
+    ],
+    "note": "Induction at a specified lift, expressed with root discriminants or the relative different."
+  },
+  "prop:onesign": {
+    "declarations": [
+      "Colmez.GeometricPeriod.approx_criteria",
+      "Colmez.period_iff_approx"
+    ],
+    "note": "Both directions of both approximate criteria. The overfield may vary with the tolerance."
+  },
+  "lem:separation": {
+    "declarations": [
+      "Colmez.exists_bottom_data",
+      "Colmez.exists_refined_bottom",
+      "Colmez.exists_chosen_bottom"
+    ],
+    "note": "The overfield and its local conditions, including the choice of a lift of the mark."
+  },
+  "lem:theta-line": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.thetaLine",
+      "Colmez.ChosenBottom.Stage.FinitePolarization.exists_principal",
+      "Colmez.ChosenBottom.Stage.family_compatible"
+    ],
+    "note": "The theta line and the compatible polarized family used at the stages, via signed Weil data."
+  },
+  "lem:split": {
+    "declarations": [
+      "Colmez.RefinedBottom.splitting_character"
+    ],
+    "note": "Construction of the splitting character with its finite and infinite restrictions."
+  },
+  "lem:levels": {
+    "declarations": [
+      "Colmez.Scales.splitWindow",
+      "Colmez.Scales.levels_of_splitWindow",
+      "Colmez.Scales.SplitLevels.gaussian_generators"
+    ],
+    "note": "Quantitative prime windows, level selection and Gaussian generators."
+  },
+  "prop:rank": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.comparison_of_period",
+      "Colmez.ChosenBottom.Stage.rank_short",
+      "Colmez.ChosenBottom.Stage.raw_selection"
+    ],
+    "note": "A kernel loss bound followed by explicit independent short images on the trace kernel."
+  },
+  "lem:pullback": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.fillingData_source",
+      "Colmez.ChosenBottom.Stage.fillingData_index",
+      "Colmez.RankFilling.class_count",
+      "Colmez.ChosenBottom.Stage.integrated_free"
+    ],
+    "note": "Source level and index, class count and freeness for the levels used in the lifts."
+  },
+  "lem:ratio": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.fillingData_ratio",
+      "Colmez.RankFilling.ratio_formula",
+      "Colmez.RankFilling.ratio_window"
+    ],
+    "note": "The ratio in the mixed second moment and its two power bounds."
+  },
+  "lem:poincare": {
+    "declarations": [
+      "Colmez.RankFilling.normalized_columns",
+      "Colmez.ChosenBottom.Stage.poincare_fit",
+      "Colmez.ChosenBottom.Stage.filling_gram"
+    ],
+    "note": "The normalized column estimates feed a mixed Gram bound for the actual kernel map."
+  },
+  "prop:bessel": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.unfolded_moment",
+      "Colmez.ChosenBottom.Stage.period_of_sums",
+      "Colmez.ChosenBottom.Stage.rieszPeriod"
+    ],
+    "note": "Selection by the translated second moment, represented by a Riesz map and its rank loss."
+  },
+  "lem:descent": {
+    "declarations": [
+      "Colmez.RankChain.first_lift_injective",
+      "Colmez.RankChain.exists_injective_descent"
+    ],
+    "note": "The split indicator and the adjoint construction of an injective descent."
+  },
+  "lem:exchange": {
+    "declarations": [
+      "Colmez.RankChain.arithmetic_exchange",
+      "Colmez.RankChain.Triangle.exchange"
+    ],
+    "note": "Exchange in the arithmetic and triangular realizations, with the scalar retained."
+  },
+  "prop:chain": {
+    "declarations": [
+      "Colmez.RankChain.Triangle.injective",
+      "Colmez.RankChain.Triangle.lower_injective",
+      "Colmez.ChosenBottom.Stage.lower_chain"
+    ],
+    "note": "Injectivity for partial rows and the lower theta chain."
+  },
+  "lem:source": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.translation_fixed_eq",
+      "Colmez.ChosenBottom.Stage.source_rank",
+      "Colmez.ChosenBottom.Stage.short_span",
+      "Colmez.Short.span_isShort_eq_top"
+    ],
+    "note": "Dimensions of the translated fixed spaces, trace kernel and short spanning vectors."
+  },
+  "prop:comparison-chain": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.GradedRow.comparison_integral",
+      "Colmez.ChosenBottom.Stage.translatedTensor_gluing",
+      "Colmez.ChosenBottom.Stage.translated_sum"
+    ],
+    "note": "The common scalar and the upper map on the trace kernel are assembled from translated tensors."
+  },
+  "lem:pair": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.GradedRow.even_of_middle",
+      "Colmez.ChosenBottom.Stage.GradedRow.last_coefficient",
+      "Colmez.Seesaw.even_on_of_pairs"
+    ],
+    "note": "Interior even rows and the last coefficient in the compact realization."
+  },
+  "lem:support": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.GradedRow.split_of_invariant",
+      "Colmez.Seesaw.invariant_of_even",
+      "Colmez.Seesaw.vanish_of_levi"
+    ],
+    "note": "Split invariance and vanishing of the relevant integrand under the trace restriction."
+  },
+  "lem:coset": {
+    "declarations": [
+      "Colmez.Seesaw.adelic_coset_sum",
+      "Colmez.Seesaw.form_cut_comparison",
+      "Colmez.ChosenBottom.Stage.GradedRow.comparison_sum"
+    ],
+    "note": "Compact cutting, the adelic coset sum and the scalar independent of the source column."
+  },
+  "lem:invariant": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.GradedRow.integral_restriction",
+      "Colmez.ChosenBottom.Stage.GradedRow.comparison_integral",
+      "Colmez.Seesaw.form_cut_identity"
+    ],
+    "note": "The invariant integral is identified with the restricted evaluation via row comparisons."
+  },
+  "lem:integral-tensor": {
+    "declarations": [
+      "Colmez.Seesaw.cleared_integral",
+      "Colmez.Seesaw.cleared_mass",
+      "Colmez.ChosenBottom.Stage.translatedTensor_gluing"
+    ],
+    "note": "Integral Fourier coefficients, their mass bound and the sum of translated pure tensors."
+  },
+  "prop:arch": {
+    "declarations": [
+      "Colmez.Arch.schur_edge_bound",
+      "Colmez.ChosenBottom.Stage.edge_cost",
+      "Colmez.ChosenBottom.Stage.stack_expansion",
+      "Colmez.ChosenBottom.Stage.mean_bound_of_transfer",
+      "Colmez.Arch.mean_columnCost",
+      "Colmez.Arch.complex_bound",
+      "Colmez.Arch.System.evaluatedWindow",
+      "Colmez.Scales.Windows.arch_loss"
+    ],
+    "note": "The stage proof bounds the stacked columns used in the determinant. It averages the weighted row costs, keeps the terminal restriction term and proves the normalized archimedean loss tends to zero."
+  },
+  "lem:transport": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.primitive_of_algebraic",
+      "Colmez.ChosenBottom.Stage.primitive_of_division",
+      "Colmez.Vacuum.of_primitive_translates",
+      "Colmez.Vacuum.Tate.transport",
+      "Colmez.Arch.conjugation_of_translates"
+    ],
+    "note": "The main path transports the full Taylor series semilinearly from algebraic division data and handles the phase uniformly in the jet order. Algebraicity of individual moved jets is a separate corollary."
+  },
+  "lem:vacuum": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.PrincipalFrames.uniform_moved_bound",
+      "Colmez.Arch.moved_vacuum_bound",
+      "Colmez.Arch.vacuum_sq",
+      "Colmez.Arch.packing_linear",
+      "Colmez.ChosenBottom.Stage.mean_of_bounded_scale",
+      "Colmez.ChosenBottom.Stage.mean_of_unit_readings",
+      "Colmez.ChosenBottom.Stage.PrincipalFrames.uniform_mean_lower",
+      "Colmez.ChosenBottom.Stage.PrincipalFrames.mean_linear_of_degree"
+    ],
+    "note": "The log supremum loss is at most Cfh. The linear lower bound on the mean is independent of the direct-image formula. The two-sided O(f) estimate uses that cited formula explicitly. The main proof uses the weaker bound f times x^30 and avoids the extra hypothesis."
+  },
+  "lem:class-count": {
+    "declarations": [
+      "Colmez.Arch.maximal_classes_le",
+      "Colmez.Arch.level_classes_le",
+      "Colmez.Arch.class_count_exp",
+      "Colmez.Arch.finrank_level_le",
+      "Colmez.Arch.source_stack_exp",
+      "Colmez.Arch.classCoefficientCost_bound"
+    ],
+    "note": "Finite codes bound the definite classes and the level index. Evaluation at representatives and the one-row Weyl dimension then bound the source and all intermediate class tuples."
+  },
+  "prop:good": {
+    "declarations": [
+      "Colmez.Local.Chain.Good.estimate",
+      "Colmez.ChosenBottom.Stage.good_estimate",
+      "Colmez.ChosenBottom.Stage.localColumns_of_expansions",
+      "Colmez.Scales.primeLoss_bound",
+      "Colmez.Scales.Windows.finite_loss"
+    ],
+    "note": "The integral coefficient expansion carries the edge saving through the chain. The proof bounds entries at the chosen simultaneous representatives, with an embedding-independent loss whose normalized sum tends to zero."
+  },
+  "lem:schur": {
+    "declarations": [
+      "Colmez.Local.simultaneous_schur",
+      "Colmez.Local.jet_alternation",
+      "Colmez.Local.ExitPlan.determinant",
+      "Colmez.Local.schur_saving",
+      "Colmez.Local.ExitPlan.schur"
+    ],
+    "note": "Simultaneous interpolation chooses one integral test for the entire family. Alternation supplies the determinant gain from the selected exits and the factorial estimate gives the digit loss."
+  },
+  "lem:errors": {
+    "declarations": [
+      "Colmez.single_edge_of_schur",
+      "Colmez.goodPrimeError_of_ge",
+      "Colmez.goodPrimeError_log_sum_le",
+      "Colmez.ChosenBottom.Stage.selected_collision",
+      "Colmez.Scales.goodErrors_bound"
+    ],
+    "note": "The selected exits, the progression restriction on long collisions and the factorial losses give an explicit error that vanishes at and above the cutoff. The logarithmically weighted bound is proved before passage to the limit."
+  },
+  "lem:factors": {
+    "declarations": [
+      "Colmez.Local.Good.oriented_direction",
+      "Colmez.ChosenBottom.Stage.Ray.shape",
+      "Colmez.ChosenBottom.Stage.Ray.exit",
+      "Colmez.ChosenBottom.Stage.Ray.additive",
+      "Colmez.MatrixFactors.scaled_integral"
+    ],
+    "note": "After orienting the primitive direction, nonintegrality forces bidegree (p^h,1) and the corresponding Frobenius target. The factor is additive up to an integral unit and integral after scaling its argument by p."
+  },
+  "lem:matrix": {
+    "declarations": [
+      "Colmez.MatrixCongruence.matrix_congruence",
+      "Colmez.MatrixCongruence.translated_sections",
+      "Colmez.MatrixCongruence.gamma_of_directions",
+      "Colmez.Local.Frame.integral_translated"
+    ],
+    "note": "The congruences are coefficientwise in a truncated multivariable jet ring. They make the product of normalized frames, and then its standard translates, integral through the required degree."
+  },
+  "lem:fixed-frame": {
+    "declarations": [
+      "Colmez.Local.Fixed.single_integral",
+      "Colmez.ChosenBottom.Stage.fixedData_of_geometry",
+      "Colmez.Local.Fixed.mixed_integral",
+      "Colmez.Local.Fixed.Frame.integral",
+      "Colmez.Local.Fixed.Expansion.integral",
+      "Colmez.ChosenBottom.Stage.fixedDisc_of_data"
+    ],
+    "note": "The fixed-prime proof separates the marked bottom block from the other blocks. It preserves the marked radii, shrinks the remaining discs by a bounded scalar and proves integrality for the translated expansion."
+  },
+  "prop:fixed": {
+    "declarations": [
+      "Colmez.Local.fixed_multiplier",
+      "Colmez.Local.exit_le_of_sum",
+      "Colmez.Local.Chain.fixed",
+      "Colmez.ChosenBottom.Stage.fixed_estimate",
+      "Colmez.Scales.fixedErrors_bound"
+    ],
+    "note": "The complete local exit series dominates the truncated weight, also at ramified primes. The chain estimate charges the extra radii and digit losses, whose normalized total over the fixed primes tends to zero."
+  },
+  "lem:ordinary": {
+    "declarations": [
+      "Colmez.Local.ThetaLift.signed_finite",
+      "Colmez.Local.FrameReading.integral_translate",
+      "Colmez.ChosenBottom.Stage.ordinary_family",
+      "Colmez.Local.Family.ordinary_of_sections",
+      "Colmez.Local.DifferentialRing.schur_le",
+      "Colmez.Local.Chain.integral"
+    ],
+    "note": "Integral theta translations and a ring stable under differentiation give ordinary Schur entries without digit loss. Integral coefficient sums and products preserve this bound, including at the auxiliary level."
+  },
+  "prop:terminal": {
+    "declarations": [
+      "Colmez.terminal_index",
+      "Colmez.terminal_lattice",
+      "Colmez.Terminal.weighted_steps",
+      "Colmez.Terminal.adelic_matrix",
+      "Colmez.ChosenBottom.Stage.splitLists_clearing",
+      "Colmez.ChosenBottom.Stage.direct_clearing"
+    ],
+    "note": "The discrete formulation gives the sublattice and its length. The geometric application uses two clearing matrices over the split valuation rings, with determinant cost bounded by the source dimension times mfb and entry loss 2mfb."
+  },
+  "lem:direct": {
+    "declarations": [
+      "Colmez.Terminal.direct_fourier",
+      "Colmez.ChosenBottom.Stage.edge_fourier",
+      "Colmez.Terminal.entry_estimate",
+      "Colmez.column_lift_padic_le",
+      "Colmez.ChosenBottom.Stage.columnRank_le"
+    ],
+    "note": "The last-column Fourier expansion costs one factor of N per output row and place. The proof bounds the translated modes and keeps their denominators in the direct chain, bypassing a separate operator-norm statement in both gauges."
+  },
+  "lem:glue": {
+    "declarations": [
+      "Colmez.Terminal.glued_eq",
+      "Colmez.ChosenBottom.Stage.stage_glue",
+      "Colmez.ChosenBottom.Stage.theta_sum_glue",
+      "Colmez.ChosenBottom.Stage.family_of_theta",
+      "Colmez.ChosenBottom.Stage.pairingScalar_norm",
+      "Colmez.ChosenBottom.Stage.commutation_norm",
+      "Colmez.glued_scalar_norm_le"
+    ],
+    "note": "The split lift law on the trace kernel gives a common scalar for the translated tensor sum. Its primitive-vector counts, pair factors and commutation factors give the mfb valuation loss."
+  },
+  "lem:adapted": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.direct_fixed",
+      "Colmez.ChosenBottom.Stage.afterUp_gauge",
+      "Colmez.ChosenBottom.Stage.modes_give_sum",
+      "Colmez.ChosenBottom.Stage.direct_of_jets",
+      "Colmez.Arch.Restriction.restriction_direct",
+      "Colmez.DirectExpansion.norm_le"
+    ],
+    "note": "Joint level invariance permits a class sum after the up operator. The mode estimates, common scalar and final restriction give the 2mfb valuation loss in the ordinary terminal gauge."
+  },
+  "lem:determinant": {
+    "declarations": [
+      "Colmez.ChosenBottom.Stage.columns_of_images",
+      "Colmez.exists_injective_evaluation",
+      "Colmez.evaluation_product_formula_le",
+      "Colmez.normalized_image_bound",
+      "Colmez.ImageColumns.product",
+      "Colmez.ImageWindow.compare",
+      "Colmez.EvaluatedWindows.imageSequence"
+    ],
+    "note": "Independent columns are evaluated at separating points. The product formula for the mixed Gram determinant allows different integral representatives at each place. The finite inequality retains explicit Stirling, level and loss terms, all tending to zero."
+  },
+  "lem:prime-sum": {
+    "declarations": [
+      "Colmez.weighted_sum_of_newman",
+      "Colmez.weighted_exit_sum",
+      "Colmez.tendsto_exit_weight_of_newman",
+      "Colmez.LineTheory.newman",
+      "Colmez.ChosenBottom.transferred_sign"
+    ],
+    "note": "Newman’s Tauberian theorem replaces the manuscript’s prime-sum argument. Analyticity on the boundary line gives the limit Z(ψ,1) − γ − 1 after subtracting log Y."
+  }
+}
